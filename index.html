@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimankovShlen — Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="logo">SimankovShlen</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Поиск по сайту">
+        </div>
+        <nav class="top-menu">
+            <a href="index.html" class="menu-link active">Всё</a>
+            <a href="#" class="menu-link">Цены</a>
+            <a href="#" class="menu-link">Новинки</a>
+            <a href="product.html" class="menu-link">Специальные предложения</a>
+        </nav>
+        <div class="profile-icon">👤</div>
+    </header>
+
+    <main class="main-content-wrapper">
+
+        <div class="slider">
+            <div class="item">
+                <div class="slide-media">
+                    <img src="food1.jpg" alt="Каша с харчо">
+                </div>
+                <div class="slideText">Каша с харчо по-калифорнийски — Шедевр недели!</div>
+            </div>
+            
+            <div class="item">
+                <div class="slide-media">
+                    <img src="food2.jpg" alt="Суп по-македонски">
+                </div>
+                <div class="slideText">Суп по-македонски — Наваристый и сытный вкус</div>
+            </div>
+            
+            <div class="item">
+                <div class="slide-media">
+                    <img src="food3.jpg" alt="Жареная рыба">
+                </div>
+                <div class="slideText">Жареная рыба "Харакири" — Острота на грани возможного</div>
+            </div>
+
+            <a class="prev" id="prevBtn">&#10094;</a>
+            <a class="next" id="nextBtn">&#10095;</a>
+        </div>
+
+        <div class="slider-dots">
+            <span class="slider-dots_item" data-index="1"></span>
+            <span class="slider-dots_item" data-index="2"></span>
+            <span class="slider-dots_item" data-index="3"></span>
+        </div>
+
+        <h2 class="section-title">Наше меню</h2>
+        <div class="catalog-container">
+            
+            <div class="product-card">
+                <img src="food1.jpg" alt="Каша с харчо">
+                <h3 class="product-title">Каша с харчо по калифорнийски</h3>
+                <p class="price-tag">250 баксов за порцию</p>
+                <a href="product.html" class="btn-buy">Подробнее</a>
+            </div>
+
+            <div class="product-card">
+                <img src="food2.jpg" alt="Суп по макидонски">
+                <h3 class="product-title">Суп по макидонски</h3>
+                <p class="price-tag">100 баксов за порцию</p>
+                <a href="product.html" class="btn-buy">Подробнее</a>
+            </div>
+
+            <div class="product-card">
+                <img src="food3.jpg" alt="Жареная рыба">
+                <h3 class="product-title">Жареная рыба “Харакири”</h3>
+                <p class="price-tag">333 доллара за рыбу</p>
+                <a href="product.html" class="btn-buy">Подробнее</a>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
